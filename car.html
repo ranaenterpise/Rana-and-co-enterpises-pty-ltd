@@ -6,62 +6,84 @@
 <title>Shahzaib and Co Enterprises Pty Ltd</title>
 <style>
 *{box-sizing:border-box;font-family:Arial,sans-serif}
-body{margin:0;background:#0b0b0d;color:#fff}
-.wrap{max-width:900px;margin:0 auto;padding:20px 16px 50px}
-.logo{font-size:26px;font-weight:800;line-height:1.2}
+body{margin:0;background:#08080a;color:#fff}
+img{width:100%;display:block;object-fit:cover}
+.top{position:sticky;top:0;background:rgba(0,0,0,.92);padding:14px 18px;z-index:5;border-bottom:1px solid #222}
+.logo{font-weight:900;font-size:19px;line-height:1.2}
 .logo span{color:#f59e0b}
-.hero{padding:55px 0 35px;text-align:center}
-.hero h1{font-size:42px;line-height:1.1;margin:0 0 14px}
-.hero h1 span{color:#f59e0b}
-.hero p{color:#bbb;font-size:17px;line-height:1.6}
-.btn{display:inline-block;background:#f59e0b;color:#000;font-weight:800;text-decoration:none;padding:15px 26px;border-radius:12px;margin-top:18px}
-h2{font-size:28px;margin:38px 0 16px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
-.box{background:#17171c;border:1px solid #2a2a33;border-radius:16px;padding:20px}
-.box h3{margin:0 0 8px;font-size:19px}
-.box p{color:#aaa;line-height:1.55;margin:0}
-.price{color:#f59e0b;font-weight:800;font-size:20px;margin-top:14px}
-.checkout{background:#fff;color:#111;border-radius:20px;padding:22px;margin-top:16px}
+.hero{position:relative}
+.hero img{height:520px;filter:brightness(.55)}
+.heroText{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:20px}
+.heroText h1{font-size:44px;line-height:1.05;margin:0}
+.heroText h1 span{color:#f59e0b}
+.heroText p{color:#ddd;font-size:17px;line-height:1.6;max-width:560px}
+.btn{background:#f59e0b;color:#000;font-weight:900;text-decoration:none;padding:15px 28px;border-radius:12px;margin-top:10px}
+.wrap{max-width:1000px;margin:0 auto;padding:10px 16px 50px}
+h2{font-size:30px;margin:42px 0 6px}
+.sub{color:#aaa;margin:0 0 18px;line-height:1.6}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.card{background:#15151a;border:1px solid #282832;border-radius:18px;overflow:hidden}
+.card img{height:175px}
+.card div{padding:18px}
+.card h3{margin:0 0 8px}
+.card p{color:#aaa;line-height:1.55;margin:0}
+.price{color:#f59e0b;font-weight:900;font-size:21px;margin-top:14px}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.gallery img{height:210px;border-radius:16px}
+.checkout{background:#fff;color:#111;border-radius:20px;padding:22px}
 .row{display:flex;justify-content:space-between;gap:14px;padding:9px 0}
-.total{border-top:1px solid #ddd;margin-top:8px;padding-top:15px;font-weight:800;font-size:19px}
-.method{border:2px solid #f59e0b;background:#fff8ec;border-radius:14px;padding:16px;font-weight:800;margin-top:16px}
+.total{border-top:1px solid #ddd;margin-top:8px;padding-top:15px;font-weight:900;font-size:19px}
+.method{border:2px solid #f59e0b;background:#fff8ec;border-radius:14px;padding:16px;font-weight:900;margin-top:16px}
 .method small{display:block;color:#666;font-weight:400;margin-top:4px}
-.pay{display:block;text-align:center;background:#111;color:#fff;text-decoration:none;font-weight:800;font-size:18px;padding:17px;border-radius:14px;margin-top:16px}
+.pay{display:block;text-align:center;background:#111;color:#fff;text-decoration:none;font-weight:900;font-size:18px;padding:17px;border-radius:14px;margin-top:16px}
 .note{color:#777;font-size:13px;text-align:center;line-height:1.5}
-footer{color:#888;text-align:center;margin-top:40px;font-size:14px;line-height:1.6}
+footer{text-align:center;color:#888;padding:35px 16px;line-height:1.7;border-top:1px solid #222}
 </style>
 </head>
 <body>
-<div class="wrap">
-<div class="logo">SHAHZAIB <span>AND CO</span><br>ENTERPRISES PTY LTD</div>
+
+<div class="top"><div class="logo">SHAHZAIB <span>AND CO</span> ENTERPRISES PTY LTD</div></div>
 
 <section class="hero">
+<img src="https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?w=1400">
+<div class="heroText">
 <h1>Premium Car Detailing<br><span>& Paint Protection</span></h1>
-<p>Professional detailing, ceramic coating and Paint Protection Film to keep your car looking brand new.</p>
-<a class="btn" href="#checkout">Book PPF Package</a>
+<p>Showroom shine, ceramic coating and Paint Protection Film by professionals.</p>
+<a class="btn" href="#checkout">Book Your Package</a>
+</div>
 </section>
 
+<div class="wrap">
 <h2>Our Services</h2>
+<p class="sub">Choose the perfect package for your car.</p>
 <div class="grid">
-<div class="box"><h3>Paint Protection Film (PPF)</h3><p>Full car protection against stone chips, scratches and road damage.</p><div class="price">From $1,499</div></div>
-<div class="box"><h3>Ceramic Coating</h3><p>Long lasting shine and protection for your car's paint.</p><div class="price">From $799</div></div>
-<div class="box"><h3>Interior Detailing</h3><p>Deep clean of seats, carpets, dashboard and all interior surfaces.</p><div class="price">From $249</div></div>
-<div class="box"><h3>Exterior Detailing</h3><p>Wash, clay bar, polish and wax for a showroom finish.</p><div class="price">From $299</div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=800"><div><h3>Paint Protection Film (PPF)</h3><p>Full car protection against stone chips, scratches and road damage.</p><div class="price">From $1,499</div></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1583121274602-3e2820c69888?w=800"><div><h3>Ceramic Coating</h3><p>Long lasting shine, gloss and protection for your paint.</p><div class="price">From $799</div></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1520340356584-f9917d1eea6f?w=800"><div><h3>Exterior Detailing</h3><p>Wash, clay bar, machine polish and wax for a showroom finish.</p><div class="price">From $299</div></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?w=800"><div><h3>Interior Detailing</h3><p>Deep clean of seats, carpets, dashboard and interior surfaces.</p><div class="price">From $249</div></div></div>
+</div>
+
+<h2>Our Work</h2>
+<p class="sub">Recent detailing and protection work.</p>
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?w=800">
+<img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800">
+<img src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=800">
+<img src="https://images.unsplash.com/photo-1553440569-bcc63803a83d?w=800">
 </div>
 
 <h2 id="checkout">Checkout</h2>
+<p class="sub">Complete your booking securely.</p>
 <div class="checkout">
 <div class="row"><span>Paint Protection Film (PPF) - Full Car</span><b>$1,499.00</b></div>
 <div class="row"><span>GST Included</span><b>$136.27</b></div>
 <div class="row total"><span>Total</span><span>$1,499.00 AUD</span></div>
-
-<div class="method">Card Payment<small>Visa, Mastercard, Amex</small></div>
-
+<div class="method">💳 Card Payment<small>Visa, Mastercard, Amex</small></div>
 <a class="pay" href="YAHAN-APNA-STRIPE-LINK-LAGAO">Pay $1,499.00 Securely</a>
 <p class="note">You will be redirected to our secure payment provider to complete your card payment.</p>
 </div>
+</div>
 
 <footer>Shahzaib and Co Enterprises Pty Ltd<br>Premium Car Detailing & Paint Protection</footer>
-</div>
 </body>
 </html>
