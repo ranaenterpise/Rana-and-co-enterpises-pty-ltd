@@ -2,88 +2,132 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Shahzaib and Co Enterprises Pty Ltd</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shahzaib and Co | Car Detailing</title>
 <style>
-*{box-sizing:border-box;font-family:Arial,sans-serif}
-body{margin:0;background:#08080a;color:#fff}
-img{width:100%;display:block;object-fit:cover}
-.top{position:sticky;top:0;background:rgba(0,0,0,.92);padding:14px 18px;z-index:5;border-bottom:1px solid #222}
-.logo{font-weight:900;font-size:19px;line-height:1.2}
-.logo span{color:#f59e0b}
-.hero{position:relative}
-.hero img{height:520px;filter:brightness(.55)}
-.heroText{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:20px}
-.heroText h1{font-size:44px;line-height:1.05;margin:0}
-.heroText h1 span{color:#f59e0b}
-.heroText p{color:#ddd;font-size:17px;line-height:1.6;max-width:560px}
-.btn{background:#f59e0b;color:#000;font-weight:900;text-decoration:none;padding:15px 28px;border-radius:12px;margin-top:10px}
-.wrap{max-width:1000px;margin:0 auto;padding:10px 16px 50px}
-h2{font-size:30px;margin:42px 0 6px}
-.sub{color:#aaa;margin:0 0 18px;line-height:1.6}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
-.card{background:#15151a;border:1px solid #282832;border-radius:18px;overflow:hidden}
-.card img{height:175px}
-.card div{padding:18px}
-.card h3{margin:0 0 8px}
-.card p{color:#aaa;line-height:1.55;margin:0}
-.price{color:#f59e0b;font-weight:900;font-size:21px;margin-top:14px}
-.gallery{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.gallery img{height:210px;border-radius:16px}
-.checkout{background:#fff;color:#111;border-radius:20px;padding:22px}
-.row{display:flex;justify-content:space-between;gap:14px;padding:9px 0}
-.total{border-top:1px solid #ddd;margin-top:8px;padding-top:15px;font-weight:900;font-size:19px}
-.method{border:2px solid #f59e0b;background:#fff8ec;border-radius:14px;padding:16px;font-weight:900;margin-top:16px}
-.method small{display:block;color:#666;font-weight:400;margin-top:4px}
-.pay{display:block;text-align:center;background:#111;color:#fff;text-decoration:none;font-weight:900;font-size:18px;padding:17px;border-radius:14px;margin-top:16px}
-.note{color:#777;font-size:13px;text-align:center;line-height:1.5}
-footer{text-align:center;color:#888;padding:35px 16px;line-height:1.7;border-top:1px solid #222}
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial}
+body{background:linear-gradient(135deg,#0f172a,#7c2d12,#111827);color:#fff}
+header{text-align:center;padding:25px;background:rgba(0,0,0,.5)}
+header h1{color:#facc15}
+nav{background:#000;padding:13px;text-align:center;position:sticky;top:0}
+nav a{color:#fff;margin:0 10px;text-decoration:none;font-weight:bold}
+.hero{background:url('https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?w=1600')center/cover;padding:95px 20px;text-align:center}
+.hero div{background:rgba(0,0,0,.65);max-width:780px;margin:auto;padding:36px;border-radius:22px}
+.hero h2{font-size:40px;color:#facc15}
+.btn{display:inline-block;background:#facc15;color:#000;padding:14px 24px;border-radius:30px;text-decoration:none;margin:6px;font-weight:bold;border:0;cursor:pointer}
+.red{background:#dc2626;color:#fff}
+section{padding:52px 20px;max-width:1150px;margin:auto}
+section h2{text-align:center;color:#facc15;margin-bottom:28px;font-size:32px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.card{background:#fff;color:#222;border-radius:18px;overflow:hidden;text-align:center;padding-bottom:20px}
+.card img{width:100%;height:185px;object-fit:cover}
+.card h3{color:#b45309;margin:15px 0 8px}
+.price{font-size:22px;font-weight:bold;color:#dc2626;margin:10px}
+.box{background:#fff;color:#222;padding:28px;border-radius:18px;line-height:1.8}
+input,select,textarea{width:100%;padding:14px;margin:8px 0;border:1px solid #ccc;border-radius:10px}
+footer{background:#000;text-align:center;padding:22px}
+.whatsapp{position:fixed;right:18px;bottom:18px;background:#25D366;color:#fff;padding:15px 20px;border-radius:50px;text-decoration:none;font-weight:bold}
+.method{border:2px solid #f59e0b;background:#fff8ec;border-radius:14px;padding:16px;font-weight:bold;text-align:center}
+.method small{display:block;color:#666;font-weight:normal;margin-top:4px}
 </style>
 </head>
 <body>
 
-<div class="top"><div class="logo">SHAHZAIB <span>AND CO</span> ENTERPRISES PTY LTD</div></div>
+<header>
+<h1>Shahzaib and Co Enterprises Pty Ltd</h1>
+<p>Premium Car Detailing | Broadmeadows VIC 3047</p>
+</header>
 
-<section class="hero">
-<img src="https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?w=1400">
-<div class="heroText">
-<h1>Premium Car Detailing<br><span>& Paint Protection</span></h1>
-<p>Showroom shine, ceramic coating and Paint Protection Film by professionals.</p>
-<a class="btn" href="#checkout">Book Your Package</a>
-</div>
-</section>
+<nav>
+<a href="#services">Services</a>
+<a href="#booking">Book Now</a>
+<a href="#payment">Payment</a>
+<a href="#contact">Contact</a>
+</nav>
 
-<div class="wrap">
-<h2>Our Services</h2>
-<p class="sub">Choose the perfect package for your car.</p>
-<div class="grid">
-<div class="card"><img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=800"><div><h3>Paint Protection Film (PPF)</h3><p>Full car protection against stone chips, scratches and road damage.</p><div class="price">From $1,499</div></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1583121274602-3e2820c69888?w=800"><div><h3>Ceramic Coating</h3><p>Long lasting shine, gloss and protection for your paint.</p><div class="price">From $799</div></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1520340356584-f9917d1eea6f?w=800"><div><h3>Exterior Detailing</h3><p>Wash, clay bar, machine polish and wax for a showroom finish.</p><div class="price">From $299</div></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?w=800"><div><h3>Interior Detailing</h3><p>Deep clean of seats, carpets, dashboard and interior surfaces.</p><div class="price">From $249</div></div></div>
-</div>
+<div class="hero"><div>
+<h2>Make Your Car Look Brand New</h2>
+<p>PPF, Ceramic Coating, Polish, Wax, Interior &amp; Exterior Detailing</p>
+<a class="btn" href="tel:+61450754115">Call 0450 754 115</a>
+<a class="btn red" href="#booking">Get Free Quote</a>
+</div></div>
 
-<h2>Our Work</h2>
-<p class="sub">Recent detailing and protection work.</p>
-<div class="gallery">
-<img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?w=800">
-<img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800">
-<img src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=800">
-<img src="https://images.unsplash.com/photo-1553440569-bcc63803a83d?w=800">
-</div>
+<section id="services"><h2>Our Services</h2><div class="grid">
+<div class="card"><img src="https://images.unsplash.com/photo-1607860108855-64acf2078ed9?w=800"><h3>PPF</h3><p>Paint Protection Film</p><div class="price">From $1,499</div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800"><h3>Ceramic Coating</h3><p>Long lasting shine</p><div class="price">From $799</div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?w=800"><h3>Interior Detailing</h3><p>Full interior deep clean</p><div class="price">From $149</div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1520340356584-f9917d1eea6f?w=800"><h3>Exterior Detailing</h3><p>Outside wash and shine</p><div class="price">From $129</div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1580273916550-e323be2ae537?w=800"><h3>Body Polish</h3><p>Restore body shine</p><div class="price">From $199</div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800"><h3>Compound Polish</h3><p>Remove scratches</p><div class="price">From $299</div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1542362567-b07e54358753?w=800"><h3>Wax Polish</h3><p>Premium wax protection</p><div class="price">From $99</div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=800"><h3>Full Detailing</h3><p>Interior + Exterior</p><div class="price">From $249</div></div>
+</div></section>
 
-<h2 id="checkout">Checkout</h2>
-<p class="sub">Complete your booking securely.</p>
-<div class="checkout">
-<div class="row"><span>Paint Protection Film (PPF) - Full Car</span><b>$1,499.00</b></div>
-<div class="row"><span>GST Included</span><b>$136.27</b></div>
-<div class="row total"><span>Total</span><span>$1,499.00 AUD</span></div>
+<section id="booking"><h2>Book Now</h2>
+<form class="box" onsubmit="sendWhatsApp(event)">
+<input id="name" placeholder="Your Name" required>
+<input id="phone" placeholder="Your Phone" required>
+<input id="car" placeholder="Car Model" required>
+<select id="service">
+<option>PPF</option><option>Ceramic Coating</option>
+<option>Interior Detailing</option><option>Exterior Detailing</option>
+<option>Body Polish</option><option>Compound Polish</option>
+<option>Wax Polish</option><option>Full Detailing</option>
+</select>
+<input id="date" type="date" required>
+<textarea id="msg" placeholder="Extra details"></textarea>
+<button class="btn red" style="width:100%">Send Booking on WhatsApp</button>
+</form></section>
+
+<section id="payment"><h2>Secure Checkout</h2>
+<div class="box">
+<h3>Select Service for Payment</h3>
+<select id="payService" onchange="updateTotal()">
+<option value="1499">PPF - $1,499</option>
+<option value="799">Ceramic Coating - $799</option>
+<option value="249">Full Detailing - $249</option>
+<option value="299">Compound Polish - $299</option>
+<option value="199">Body Polish - $199</option>
+<option value="149">Interior Detailing - $149</option>
+<option value="129">Exterior Detailing - $129</option>
+<option value="99">Wax Polish - $99</option>
+</select>
+
+<h3 style="margin:20px 0 10px">Payment Method</h3>
 <div class="method">💳 Card Payment<small>Visa, Mastercard, Amex</small></div>
-<a class="pay" href="YAHAN-APNA-STRIPE-LINK-LAGAO">Pay $1,499.00 Securely</a>
-<p class="note">You will be redirected to our secure payment provider to complete your card payment.</p>
-</div>
-</div>
 
-<footer>Shahzaib and Co Enterprises Pty Ltd<br>Premium Car Detailing & Paint Protection</footer>
+<hr style="margin:20px 0">
+<p style="display:flex;justify-content:space-between;font-size:20px">
+<span>Total</span><b id="total">$1,499</b></p>
+
+<a id="payBtn" class="btn red" style="display:block;text-align:center;font-size:18px" href="YAHAN-APNA-STRIPE-LINK-LAGAO">🔒 Pay Securely</a>
+
+<p style="text-align:center;margin-top:15px">
+<b style="background:#1a1f71;color:#fff;padding:6px 12px;border-radius:6px">VISA</b>
+<b style="background:#000;color:#fff;padding:6px 12px;border-radius:6px">Mastercard</b>
+<b style="background:#2e77bc;color:#fff;padding:6px 12px;border-radius:6px">AMEX</b>
+</p>
+</div></section>
+
+<section id="contact"><h2>Contact Us</h2>
+<div class="box" style="text-align:center">
+<p><b>Shahzaib and Co Enterprises Pty Ltd</b></p>
+<p>4/327 Camp Road, Broadmeadows VIC 3047</p>
+<p><b>Phone:</b> <a href="tel:+61450754115">0450 754 115</a></p>
+<p><b>Email:</b> <a href="mailto:ashahzaibrana1u@gmail.com">ashahzaibrana1u@gmail.com</a></p>
+<p>Mon-Sun, 7:00 AM - 9:00 PM</p>
+</div></section>
+
+<footer>© 2026 Shahzaib and Co Enterprises Pty Ltd</footer>
+<a class="whatsapp" href="https://wa.me/61450754115" target="_blank">💬 WhatsApp</a>
+
+<script>
+function sendWhatsApp(e){
+e.preventDefault();
+let t='Car Detailing Booking%0AName: '+name.value+'%0APhone: '+phone.value+'%0ACar: '+car.value+'%0AService: '+service.value+'%0ADate: '+date.value+'%0ADetails: '+msg.value;
+window.open('https://wa.me/61450754115?text='+t,'_blank');
+}
+function updateTotal(){total.innerText='$'+Number(payService.value).toLocaleString();}
+</script>
 </body>
 </html>
