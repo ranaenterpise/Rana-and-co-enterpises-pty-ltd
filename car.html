@@ -27,8 +27,6 @@ section h2{text-align:center;color:#facc15;margin-bottom:28px;font-size:32px}
 input,select,textarea{width:100%;padding:14px;margin:8px 0;border:1px solid #ccc;border-radius:10px}
 footer{background:#000;text-align:center;padding:22px}
 .whatsapp{position:fixed;right:18px;bottom:18px;background:#25D366;color:#fff;padding:15px 20px;border-radius:50px;text-decoration:none;font-weight:bold}
-.method{border:2px solid #f59e0b;background:#fff8ec;border-radius:14px;padding:16px;font-weight:bold;text-align:center}
-.method small{display:block;color:#666;font-weight:normal;margin-top:4px}
 </style>
 </head>
 <body>
@@ -81,7 +79,7 @@ footer{background:#000;text-align:center;padding:22px}
 
 <section id="payment"><h2>Secure Checkout</h2>
 <div class="box">
-<h3>Select Service for Payment</h3>
+<h3>Order Summary</h3>
 <select id="payService" onchange="updateTotal()">
 <option value="1499">PPF - $1,499</option>
 <option value="799">Ceramic Coating - $799</option>
@@ -94,18 +92,34 @@ footer{background:#000;text-align:center;padding:22px}
 </select>
 
 <h3 style="margin:20px 0 10px">Payment Method</h3>
-<div class="method">💳 Card Payment<small>Visa, Mastercard, Amex</small></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;text-align:center">
+<button class="btn" onclick="showPay('Card')">💳 Card</button>
+<button class="btn" onclick="showPay('PayPal')">PayPal</button>
+<button class="btn" onclick="showPay('Apple Pay')">Apple Pay</button>
+<button class="btn" onclick="showPay('Google Pay')">Google Pay</button>
+<button class="btn" onclick="showPay('Afterpay')">Afterpay</button>
+<button class="btn" onclick="showPay('Cash / PayID')">Cash / PayID</button>
+</div>
+
+<div id="payBox" style="margin-top:20px">
+<input placeholder="Card Number 1234 5678 9012 3456">
+<input placeholder="Name on Card">
+<div style="display:flex;gap:10px">
+<input placeholder="MM/YY"><input placeholder="CVV" type="password">
+</div>
+</div>
 
 <hr style="margin:20px 0">
 <p style="display:flex;justify-content:space-between;font-size:20px">
 <span>Total</span><b id="total">$1,499</b></p>
 
-<a id="payBtn" class="btn red" style="display:block;text-align:center;font-size:18px" href="YAHAN-APNA-STRIPE-LINK-LAGAO">🔒 Pay Securely</a>
+<button class="btn red" style="width:100%;font-size:18px" onclick="payNow()">🔒 Pay Securely</button>
 
 <p style="text-align:center;margin-top:15px">
 <b style="background:#1a1f71;color:#fff;padding:6px 12px;border-radius:6px">VISA</b>
 <b style="background:#000;color:#fff;padding:6px 12px;border-radius:6px">Mastercard</b>
 <b style="background:#2e77bc;color:#fff;padding:6px 12px;border-radius:6px">AMEX</b>
+<b style="background:#003087;color:#fff;padding:6px 12px;border-radius:6px">PayPal</b>
 </p>
 </div></section>
 
@@ -122,12 +136,26 @@ footer{background:#000;text-align:center;padding:22px}
 <a class="whatsapp" href="https://wa.me/61450754115" target="_blank">💬 WhatsApp</a>
 
 <script>
+let method='Card';
 function sendWhatsApp(e){
 e.preventDefault();
 let t='Car Detailing Booking%0AName: '+name.value+'%0APhone: '+phone.value+'%0ACar: '+car.value+'%0AService: '+service.value+'%0ADate: '+date.value+'%0ADetails: '+msg.value;
 window.open('https://wa.me/61450754115?text='+t,'_blank');
 }
 function updateTotal(){total.innerText='$'+Number(payService.value).toLocaleString();}
+function showPay(type){
+method=type;
+let pages={
+'Card':'<input placeholder="Card Number 1234 5678 9012 3456"><input placeholder="Name on Card"><div style="display:flex;gap:10px"><input placeholder="MM/YY"><input placeholder="CVV" type="password"></div>',
+'PayPal':'<p style="text-align:center">You will be redirected to <b>PayPal</b></p>',
+'Apple Pay':'<p style="text-align:center">🍎 Confirm with <b>Apple Pay</b></p>',
+'Google Pay':'<p style="text-align:center">Confirm with <b>Google Pay</b></p>',
+'Afterpay':'<p style="text-align:center">Pay in 4 with <b>Afterpay</b></p>',
+'Cash / PayID':'<p style="text-align:center"><b>PayID:</b> 0450 754 115</p>'
+};
+payBox.innerHTML=pages[type];
+}
+function payNow(){alert(method+' se '+total.innerText+' payment page khulega');}
 </script>
 </body>
 </html>
